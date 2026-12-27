@@ -1,0 +1,30 @@
+# Node / Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment & Secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+
+# Android / Gradle build outputs
+TNPSCPrepApp/android/app/build/
+TNPSCPrepApp/android/build/
+TNPSCPrepApp/android/.gradle/
+TNPSCPrepApp/android/local.properties
+TNPSCPrepApp/android/.cxx/
+*.apk
+*.aab
+*.keystore
+!TNPSCPrepApp/android/app/debug.keystore
+
+# iOS build outputs
+TNPSCPrepApp/ios/Pods/
+TNPSCPrepApp/ios/build/
+
+# Metro / Temp / OS
+.metro-health-check*
+.DS_Store
+Thumbs.db
