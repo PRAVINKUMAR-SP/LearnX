@@ -1,9 +1,7 @@
-// Point this to your deployed Node/Express + MongoDB backend URL.
-// Android Emulator reaches host machine localhost via 10.0.2.2
-// Physical phone on same Wi-Fi: use your PC's LAN IP (e.g. http://192.168.1.5:5000/api)
-export const API_BASE_URL = 'http://10.0.2.2:5000/api';
+// Live Render + MongoDB Atlas API endpoint
+export const API_BASE_URL = 'https://learnx-j4xy.onrender.com/api';
 
-const TIMEOUT_MS = 2500;
+const TIMEOUT_MS = 10000;
 
 async function request(path, options = {}) {
   const controller = new AbortController();
